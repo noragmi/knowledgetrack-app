@@ -54,6 +54,10 @@ We measure success through:
 * **Completion:** High conversion of users reaching "Level 2" or earning "Gold Certifications."
 
 
+### Requirements
+* Add all screen image previews for your application when you are finished  
+
+
 ## USER INTERFACE
 Please Check the url for the Ui (https://www.figma.com/design/fWval6M9YNcERw5rXO79OL/Tabbed-User-Profile--Community-?node-id=0-1&p=f)
 
